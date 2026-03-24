@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego Piedra, Papel o Tijera</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Piedra, Papel o Tijera</h1>
+        
+        <div id="marcador">
+            Usuario: <span id="puntos-usuario">0</span> | PC: <span id="puntos-pc">0</span>
+        </div>
+
+        <div id="juego">
+            <button onclick="jugar('piedra')">Piedra</button>
+            <button onclick="jugar('papel')">Papel</button>
+            <button onclick="jugar('tijera')">Tijera</button>
+        </div>
+
+        <div id="resultado">
+            <p id="mensaje">¡Elige una opción!</p>
+            <p id="detalle"></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
